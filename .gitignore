@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Model weights, if you ever pull them into the project
+*.safetensors
+*.gguf
+models/
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
